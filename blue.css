@@ -1,0 +1,92 @@
+/* Configurações de Fundo */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #050505;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+}
+
+.menu-container {
+    text-align: center;
+}
+
+/* Título Neon */
+.neon-title {
+    font-size: 5rem;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin-bottom: 50px;
+    text-shadow: 
+        0 0 5px #fff,
+        0 0 10px #fff,
+        0 0 20px #00d2ff,
+        0 0 40px #3a7bd5,
+        0 0 80px #3a7bd5;
+    animation: pulse 2s infinite alternate;
+}
+
+/* Botão 3D Jogar */
+.btn-3d {
+    position: relative;
+    background: #3a7bd5; /* Cor da "lateral" do botão */
+    border: none;
+    border-radius: 12px;
+    padding: 0;
+    cursor: pointer;
+    outline-offset: 4px;
+    transition: filter 250ms;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.btn-top {
+    display: block;
+    padding: 12px 42px;
+    border-radius: 12px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    background: #00d2ff; /* Cor do topo do botão */
+    color: white;
+    transform: translateY(-6px); /* Cria o efeito de altura */
+    transition: transform 250ms cubic-bezier(.3, .7, .4, 1);
+}
+
+.btn-3d:hover .btn-top {
+    transform: translateY(-8px);
+}
+
+.btn-3d:active .btn-top {
+    transform: translateY(-2px);
+}
+
+/* Botões Secundários */
+.btn-nav {
+    display: block;
+    width: 100%;
+    background: transparent;
+    border: 1px solid #00d2ff;
+    color: #00d2ff;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-nav:hover {
+    background: rgba(0, 210, 255, 0.1);
+    box-shadow: 0 0 15px #00d2ff;
+}
+
+/* Animação do Título */
+@keyframes pulse {
+    from { opacity: 1; }
+    to { opacity: 0.8; }
+}
+
+

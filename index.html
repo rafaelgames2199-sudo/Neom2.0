@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-select=none">
+    <title>3 BLUE - In Game</title>
+    <link rel="stylesheet" href="neon.css">
+</head>
+<body oncontextmenu="return false;">
+
+    <div id="game_container">
+        <div id="hud">
+            DATA: <span id="score">0</span>
+            <div class="hp-bg"><div id="hp-bar"></div></div>
+        </div>
+        
+        <canvas id="gameCanvas"></canvas>
+        
+        <div class="controls">
+            <div class="d-pad">
+                <div></div> <div class="btn" id="up">↑</div> <div></div>
+                <div class="btn" id="left">←</div> <div class="btn" id="down">↓</div> <div class="btn" id="right">→</div>
+            </div>
+            <div class="action-buttons">
+                <button class="btn-action" id="jump">PULAR</button>
+                <button class="btn-action" id="shoot">ATK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="neon.js"></script>
+</body>
+</html>
